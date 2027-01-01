@@ -12,14 +12,14 @@ class Undatum < Formula
 
   desc "Convert, inspect, validate and transform data files"
   homepage "https://github.com/datenoio/undatum"
-  url "https://files.pythonhosted.org/packages/6a/6e/53cec6eaa8948ea411971ac9ad852c20cb889b72ed0f16b9e8a4a9f8091e/undatum-2.0.1.tar.gz"
-  sha256 "b693dbfe95802dac5de29ecfbc78dbb208a7f984cca5a48d0c976899643e3ca8"
+  url "https://files.pythonhosted.org/packages/ab/0a/cc083edaa1fa850a700c000c1d28098b893145311d4111ab85f14b13dab5/undatum-2.1.0.tar.gz"
+  sha256 "ade8c0f5625b595418df03f26b397b630248159a2e4fb9a20d8994f7103813bc"
   license "MIT"
 
   depends_on "python@3.13"
 
-  # The dependencies are prebuilt wheels: an absolute install name does not fit in the
-  # Mach-O header of some of them (orjson), so their @rpath names stay as they are.
+  # The dependencies are prebuilt wheels: an absolute install name may not fit in the Mach-O
+  # header of some of them, so their @rpath names stay as they are.
   preserve_rpath
 
   def install
