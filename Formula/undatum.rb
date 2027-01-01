@@ -12,8 +12,8 @@ class Undatum < Formula
 
   desc "Convert, inspect, validate and transform data files"
   homepage "https://github.com/datenoio/undatum"
-  url "https://files.pythonhosted.org/packages/ab/0a/cc083edaa1fa850a700c000c1d28098b893145311d4111ab85f14b13dab5/undatum-2.1.0.tar.gz"
-  sha256 "ade8c0f5625b595418df03f26b397b630248159a2e4fb9a20d8994f7103813bc"
+  url "https://files.pythonhosted.org/packages/f4/8c/65b2c58bd1333d47725e1312a3d0177f171331aaa5af023702eadd506e60/undatum-2.1.1.tar.gz"
+  sha256 "b3737da12a9ce7c1f4ab4e3e21d62a417e2676cf2ce9f11d7ebbc9bc1af2b701"
   license "MIT"
 
   depends_on "python@3.13"
